@@ -63,7 +63,8 @@ The project focuses on understanding and implementing cloud deployment, networki
 
 ### Architecture Flow
 
-<img width="423" height="676" alt="image" src="https://github.com/user-attachments/assets/41f446a1-95b4-4bb6-b854-1a6f8b60677b" />
+<img width="750" height="492" alt="image" src="https://github.com/user-attachments/assets/7eb50cc2-01ab-46ec-b4eb-501efeebcef0" />
+
 
 
 ### Architecture Explanation
